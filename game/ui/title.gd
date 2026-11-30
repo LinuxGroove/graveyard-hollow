@@ -549,4 +549,4 @@ AI players' language models download on first use
 under their own licenses.
 
 Copyright (c) 2026 The LinuxGroove team
-Graveyard Hollow is free software under the MIT license.[/center]"""
+Graveyard Hollow is free software under the GNU General Public License, version 3 or later.[/center]"""
